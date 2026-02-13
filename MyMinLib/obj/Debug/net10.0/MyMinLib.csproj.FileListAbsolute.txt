@@ -1,0 +1,11 @@
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\bin\Debug\net10.0\MyMinLib.deps.json
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\bin\Debug\net10.0\MyMinLib.dll
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\bin\Debug\net10.0\MyMinLib.pdb
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\obj\Debug\net10.0\MyMinLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\obj\Debug\net10.0\MyMinLib.AssemblyInfoInputs.cache
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\obj\Debug\net10.0\MyMinLib.AssemblyInfo.cs
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\obj\Debug\net10.0\MyMinLib.csproj.CoreCompileInputs.cache
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\obj\Debug\net10.0\MyMinLib.dll
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\obj\Debug\net10.0\refint\MyMinLib.dll
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\obj\Debug\net10.0\MyMinLib.pdb
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyMinLib\obj\Debug\net10.0\ref\MyMinLib.dll

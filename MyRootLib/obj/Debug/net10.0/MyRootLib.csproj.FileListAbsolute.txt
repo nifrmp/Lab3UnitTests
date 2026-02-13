@@ -1,0 +1,11 @@
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\bin\Debug\net10.0\MyRootLib.deps.json
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\bin\Debug\net10.0\MyRootLib.dll
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\bin\Debug\net10.0\MyRootLib.pdb
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\obj\Debug\net10.0\MyRootLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\obj\Debug\net10.0\MyRootLib.AssemblyInfoInputs.cache
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\obj\Debug\net10.0\MyRootLib.AssemblyInfo.cs
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\obj\Debug\net10.0\MyRootLib.csproj.CoreCompileInputs.cache
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\obj\Debug\net10.0\MyRootLib.dll
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\obj\Debug\net10.0\refint\MyRootLib.dll
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\obj\Debug\net10.0\MyRootLib.pdb
+C:\Users\Nicole A Frimpong\Downloads\Chapter4\MyRootLib\obj\Debug\net10.0\ref\MyRootLib.dll
